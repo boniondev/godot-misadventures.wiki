@@ -1,0 +1,5 @@
+Welcome to the godot-misadventures wiki!
+
+This is where docs, descriptions, summaries of projects that are contained within this repository.
+
+[[2playershumptest]]
