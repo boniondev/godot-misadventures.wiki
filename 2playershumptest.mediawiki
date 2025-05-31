@@ -13,3 +13,7 @@ I briefly considered using UPnP, but then I realized most modern routers nowaday
 The last valid option available was using a relay server, which is what most P2P games use (Steamworks and Epic Online Services, for games on Steam and Epic, respectively). A relay server is the easiest option here, but I would have had to set up my own relay server, which costs money to keep up, and I would also have had to deal with the fact my server handles IPs, which under the GDRP is considered "Personal Data", and as such must be compliant to GDPR regulations.
 
 At that point, I dropped the project altogether.
+
+== Not all is lost ==
+While I was working on this, I had the need to log things. Connections, data send, received, and so on.
+I noticed Godot didn't really have any significant logging tools beyond printing, and so, [https://github.com/boniondev/godot-misadventures/blob/main/2playershumptest/FCabinet.gd I came up with my own.] 
