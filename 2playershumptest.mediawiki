@@ -1,2 +1,7 @@
-Under construction!
-<!-- This was my attempt at making a 2 player arcade game. One player would act as a host, and the other player -->
+This was my attempt at making a 2 player arcade game. One player would act as a host, and the other player would connect to them. I got it working correctly to some extent, but I ultimately dropped it due to the headache involving multiplayer connectivity.
+
+== The headache ==
+=== Introduction ===
+The basis of multiplayer games is multiple people playing together, over the internet, in this case. There are a few ways to achieve this:
+* Server-Client: Players connect to an external server that takes most of the computational load related to game simulation and data transmission. The clients, in this case, only carry the burden of interpreting what the server sends to them, and respond appropriately. This is what most big or competitive games use.
+* P2P: Players connect directly to each other, with no server in between, though this is not always the case. Obviously, your router won't let anyone simply connect to your computer. They must be "let in". If you have nothing but one player trying to connect to another, the player on the receiving end must Port Forward the ports used on their router, though this is a process that most people don't know how to do. An alternative is to use UPnP (Universal Plug and Play), which lets any program open ports simply by asking the router
