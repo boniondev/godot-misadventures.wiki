@@ -3,5 +3,13 @@ This was my attempt at making a 2 player arcade game. One player would act as a 
 == The headache ==
 === Introduction ===
 The basis of multiplayer games is multiple people playing together, over the internet, in this case. There are a few ways to achieve this:
-* Server-Client: Players connect to an external server that takes most of the computational load related to game simulation and data transmission. The clients, in this case, only carry the burden of interpreting what the server sends to them, and respond appropriately. This is what most big or competitive games use.
-* P2P: Players connect directly to each other, with no server in between, though this is not always the case. Obviously, your router won't let anyone simply connect to your computer. They must be "let in". If you have nothing but one player trying to connect to another, the player on the receiving end must Port Forward the ports used on their router, though this is a process that most people don't know how to do. An alternative is to use UPnP (Universal Plug and Play), which lets any program open ports simply by asking the router
+* '''Server-Client''': Players connect to an external server that takes most of the computational load related to game simulation and data transmission. The clients, in this case, only carry the burden of interpreting what the server sends to them, and respond appropriately(and running the game, obviously). This is what most big or competitive games use.
+* '''P2P''': Players connect directly to each other, with no server in between, though this is not always the case with relay servers. In any case, P2P multiplayer usually involves multiple clients sharing the load between each other, or one client acting as a host to which everyone else connects to. 
+=== My approach ===
+I immediately took the P2P route, and initially, it was promising. To test it out, I would simply run two instances of the game, and connect to myself, which worked fine. No desyncs, controls worked, things would move. But then came the time to try it non-locally. Unsurprisingly, that didn't work out. For someone to connect to me, I would have to manually open the port being used, something that not everyone can or knows how to do.
+
+I briefly considered using UPnP, but then I realized most modern routers nowadays have it (rightfully) disabled by default as pretty much and program can "ask" the router to open ports.
+
+The last valid option available was using a relay server, which is what most P2P games use (Steamworks and Epic Online Services, for games on Steam and Epic, respectively). A relay server is the easiest option here, but I would have had to set up my own relay server, which costs money to keep up, and I would also have had to deal with the fact my server handles IPs, which under the GDRP is considered "Personal Data", and as such must be compliant to GDPR regulations.
+
+At that point, I dropped the project altogether.
