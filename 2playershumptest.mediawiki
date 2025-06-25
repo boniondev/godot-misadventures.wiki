@@ -16,4 +16,4 @@ At that point, I dropped the project altogether.
 
 == Not all is lost ==
 While I was working on this, I had the need to log things. Connections, data send, received, and so on.
-I noticed Godot didn't really have any significant logging tools beyond printing, and so, [https://github.com/boniondev/godot-misadventures/blob/main/2playershumptest/FCabinet.gd I came up with my own.] 
+I noticed Godot didn't really have any significant logging tools beyond printing, and so, [https://github.com/boniondev/godot-misadventures/blob/main/2playershumptest/FCabinet.gd I came up with my own], which later evolved into a proper working logger, which can be found [https://github.com/boniondev/BonionsLoggingUtils here].
