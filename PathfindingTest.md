@@ -11,7 +11,7 @@ Unthreaded<br/>
 Threaded<br/>
 <img width="925" height="209" alt="threaded" src="https://github.com/user-attachments/assets/236b55d3-13c8-4e10-b36a-a5705b9fb993" /><br/>
 
-In the middle of the graph of the unthreaded test, you can see at some point the single thread got overwhelmed and resulted in a very big drop if frames, while in the threaded test, the spikes stayed mostly the same, but at the same time, sudden, short bursts of calculation demand have deeper spikes than the unthreaded.<br/>
+In the middle of the graph of the unthreaded test, you can see at some point the single thread got overwhelmed and resulted in a very big drop in frames, while in the threaded test, the spikes stayed mostly the same, but at the same time, sudden, short bursts of calculation demand have deeper spikes than the unthreaded.<br/>
 
 The takeaway from this is that threads are useful for constant heavy operations, while short demands are best left unthreaded<br/>
 Still, I generally recommend threading pathfinding. This test was intentionally done with a large number of navigation agents and obstacles to stress test, and does not necessarily represent actual scenarios.<br/>
