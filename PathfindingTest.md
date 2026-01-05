@@ -1,6 +1,6 @@
 A test to compare threaded and unthreaded pathfinding.
 
-Both scenes generate a pattern of obstacles and chasers (using a seed) that will pathfind towards the target, which will teleport around.<br/>
+Both scenes generate a pattern of obstacles and chasers (using a seed) that will pathfind towards the target, which will move around.<br/>
 The scene intentionally generates an exorbitant amount of chasers that all pathfind individually, in order to cause reduction in performances to compare threaded and unthreaded against each other.
 
 Testing revealed that threaded pathfinding can indeed improve performance significantly, but only under certain circumstances.<br/>
