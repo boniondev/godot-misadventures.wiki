@@ -5,4 +5,5 @@ This is where docs, descriptions, summaries of projects that are contained withi
 [[2playershumptest]]<br/>
 [[AvoidanceTest]]<br/>
 [[ManueveringTest]]<br/>
-[[PathfindingTest]]
+[[PathfindingTest]]<br/>
+[[LockOnSpinningIndicatorTest]]
