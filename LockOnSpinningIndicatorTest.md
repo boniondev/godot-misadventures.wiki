@@ -1,0 +1,7 @@
+A somewhat but slightly less so simple thing I made. I initially just wanted some sort of "lock-on" system for auto-aim, but I was not satisfied with a simple spinning sprite over the target. This is my successful attempt at making the indicator multi part, with each part being able to move, and thus being able to do some cool looking things with it (in this case, each part moves outwards and gradually fades away and stops its spin). Could you have done this with a simple animation? Probably, but I prefer to do things on code for ease of customization.
+
+Downloading the entire folder and running the scene should work, but do keep in mind the centering of the indicator assumes the viewport is 1920x1080, so change either the viewport or the code if this is not the case. (Ideally you'd just take the current viewport size, but this is a test setting after all).
+
+As for why every piece has 2 fragments, it was easier than fiddling around with the SVG to make proper looking diagonal lines that didn't look weird. MeshInstance2D is more or less the same as Sprite2D, but you don't waste extra GPU drawing the transparent pixels. 
+
+I have also started using StringNames `&"i_am_a_stringname"` and NodePaths `^"i_am_a_nodepath"`, since it's less processing Godot has to do to convert strings into what it actually needs. Does it change performance that much? I am not sure, probably not, but it's basically free performance for no effort, so why not?
